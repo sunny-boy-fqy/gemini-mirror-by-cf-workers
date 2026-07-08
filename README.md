@@ -2,6 +2,8 @@
 [![Deploy to Cloudflare Workers](https://img.shields.io/badge/Deploy%20to-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)](https://dash.cloudflare.com)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+![项目界面截图](./images/1.png)
+
 这是一个基于 Cloudflare Workers 构建的 Gemini 镜像/反向代理服务。**专为直连不便的网络环境优化，无需开启任何特殊代理代理，即可在大陆网络环境下直接、顺畅地访问和使用 Gemini。**（如果你在想用gemini时使用临时电脑且不想挂梯子，可以使用本自制镜像站）
 
 > **免责声明**：本项目仅供学习、研究和个人跨地域访问测试使用。请勿用于商业用途或非法操作。
